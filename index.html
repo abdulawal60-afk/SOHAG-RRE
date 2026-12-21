@@ -41,7 +41,7 @@
       color: var(--text-main);
       font-family: 'Kalpurush', 'Plus Jakarta Sans', sans-serif;
       line-height: 1.45;
-      overflow-x: clip;
+      overflow-x: visible;
     }
 
     body.en-mode {
@@ -78,7 +78,7 @@
 
     /* মোবাইলে বড় ফন্ট */
     @media (max-width: 768px) {
-      html { font-size: 18px; }
+      html { font-size: 17px; }
       body { font-size: 16px; line-height: 1.55; }
       .text-xs { font-size: 14px !important; line-height: 1.5 !important; }
       .text-sm { font-size: 16px !important; line-height: 1.55 !important; }
@@ -254,14 +254,9 @@
   <div id="app-shell" class="hidden max-w-md lg:max-w-4xl mx-auto px-3.5 pt-3 space-y-2.5">
 
     <!-- লক করা সবুজ হেডার বার: স্ক্রল করলেও উপরে স্থির থাকবে -->
-    <header class="sticky top-1.5 z-30 rounded-[22px] shadow-md bg-gradient-to-r from-[#14472c] via-[#14304f] to-[#19564b] px-2.5 sm:px-3.5 py-2.5 sm:py-3 text-white flex items-center justify-between gap-1.5 sm:gap-2 border border-white/10">
+    <header class="sticky top-2 z-40 rounded-[22px] shadow-md bg-gradient-to-r from-[#0e2438] via-[#14304f] to-[#1d4568] px-2.5 sm:px-3.5 py-2.5 sm:py-3 text-white flex items-center justify-between gap-1.5 sm:gap-2 border border-white/10">
       <div class="flex items-center gap-2 sm:gap-2.5 min-w-0">
-        <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-2xl bg-white/15 border border-white/25 backdrop-blur-xs flex flex-col items-center justify-center text-white shadow-xs shrink-0">
-          <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M3 10.5L12 3l9 7.5V20a1 1 0 01-1 1h-5v-6H9v6H4a1 1 0 01-1-1v-9.5z"/>
-          </svg>
-          <span class="text-[7.5px] sm:text-[8px] font-extrabold tracking-widest leading-none mt-0.5">RRE</span>
-        </div>
+        <img src="logo.png" alt="Logo" class="w-10 h-10 sm:w-11 sm:h-11 rounded-2xl shadow-xs shrink-0" onerror="this.style.display='none'">
         <div class="min-w-0">
           <div class="flex items-center gap-1 sm:gap-1.5 flex-nowrap">
             <h1 class="text-[13px] sm:text-[15px] font-extrabold tracking-tight text-white leading-none shrink-0">RRE</h1>

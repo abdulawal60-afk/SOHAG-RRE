@@ -74,6 +74,23 @@
       backdrop-filter: blur(4px);
     }
 
+
+    /* মোবাইলে বড় ফন্ট */
+    @media (max-width: 768px) {
+      html { font-size: 18px; }
+      body { font-size: 16px; line-height: 1.55; }
+      .text-xs { font-size: 14px !important; line-height: 1.5 !important; }
+      .text-sm { font-size: 16px !important; line-height: 1.55 !important; }
+      .text-base { font-size: 18px !important; }
+      .text-lg { font-size: 21px !important; }
+      [class*="text-[7.5px]"], [class*="text-[8px]"], [class*="text-[9px]"] { font-size: 12px !important; }
+      [class*="text-[10px]"], [class*="text-[10.5px]"] { font-size: 13px !important; }
+      [class*="text-[11px]"] { font-size: 14px !important; }
+      [class*="text-[12px]"], [class*="text-[13px]"] { font-size: 15px !important; }
+      input, select, textarea { font-size: 16px !important; }
+      button { min-height: 42px; }
+    }
+
     @media print {
       @page {
         size: A4 portrait;
@@ -162,12 +179,8 @@
     <div class="w-full max-w-md soft-card p-6 space-y-5 shadow-xl">
       <div class="flex items-center justify-between">
         <div class="flex items-center gap-3">
-          <div class="w-12 h-12 rounded-2xl bg-[#1658a8] flex flex-col items-center justify-center text-white shadow-sm">
-            <span class="text-lg leading-none">🏠</span>
-            <span class="text-[10px] font-bold tracking-wider mt-0.5">RRE</span>
-          </div>
+          <img src="logo.png" alt="Logo" class="w-14 h-14 rounded-2xl shadow-md" onerror="this.style.display='none'">
           <div>
-            <img src="logo.png" alt="Logo" class="w-20 h-20 rounded-2xl mx-auto mb-2 shadow-md" onerror="this.style.display='none'">
             <h1 class="text-lg font-extrabold text-[#101c2b]" id="auth-title">RRE হিসাব</h1>
             <p class="text-xs text-[#68758c]" id="auth-subtitle">রুম ভাড়া ও খরচ ব্যবস্থাপনা</p>
           </div>
